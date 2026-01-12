@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday, My Love!</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome for Icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <!-- GSAP (GreenSock Animation) for Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+  <style>
+    body {
+      background: linear-gradient(to bottom right, #0f172a, #1e293b);
+      color: white;
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      overflow: hidden;
+    }
+    .heart {
+      position: absolute;
+      font-size: 3rem;
+      color: #ff007a;
+      animation: float 6s infinite ease-in-out;
+      opacity: 0.8;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Floating Hearts -->
+  <i class="fas fa-heart heart" style="top: 10%; left: 20%;"></i>
+  <i class="fas fa-heart heart" style="top: 40%; right: 15%;"></i>
+  <i class="fas fa-heart heart" style="bottom: 15%; left: 10%;"></i>
+
+  <!-- Main Content -->
+  <div>
+    <h1 class="text-5xl font-bold mt-10">🎉 Happy Birthday, My Love! 🎉</h1>
+    <p class="text-lg mt-4">On your special day, I just want to say...</p>
+    <p class="text-xl text-pink-300 italic mt-4">
+      "You fill my life with so much happiness, joy, and love. Here's to making your birthday as magical as you!"
+    </p>
+    <p class="text-lg mt-8">🌟 Lots of love, hugs, and kisses! 💋</p>
+
+    <!-- Button -->
+    <button class="mt-10 bg-pink-500 text-white px-6 py-3 text-lg rounded hover:bg-pink-700">
+      🎁 Click for Your Surprise 🎁
+    </button>
+  </div>
+
+  <!-- Lo-fi Birthday Background Music -->
+  <audio autoplay loop hidden>
+    <source src="birthday-tune.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- GSAP Animation -->
+  <script>
+    // Randomly moving hearts with GSAP
